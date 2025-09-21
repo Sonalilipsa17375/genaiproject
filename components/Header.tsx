@@ -108,22 +108,6 @@ export default function Header() {
         </div>
       </div>
 
-      {/* Navigation */}
-      <nav className="bg-amazon-blue px-4 py-2">
-        <div className="max-w-7xl mx-auto">
-          <div className="hidden lg:flex items-center space-x-6">
-            <button className="flex items-center space-x-1 hover:text-amazon-orange transition-colors">
-              <Menu size={16} />
-              <span>All</span>
-            </button>
-            <a href="#" className="hover:text-amazon-orange transition-colors">Today's Deals</a>
-            <a href="#" className="hover:text-amazon-orange transition-colors">Customer Service</a>
-            <a href="#" className="hover:text-amazon-orange transition-colors">Registry</a>
-            <a href="#" className="hover:text-amazon-orange transition-colors">Gift Cards</a>
-            <a href="#" className="hover:text-amazon-orange transition-colors">Sell</a>
-          </div>
-        </div>
-      </nav>
 
       {/* Mobile Menu */}
       {isMenuOpen && (
